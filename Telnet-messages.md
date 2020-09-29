@@ -1,6 +1,6 @@
 Telnet messages looks as follows:
 
-`0.511sec:868.205MHz: 5:1:3D0502 091534: [ +48.78067, +11.01614]deg 2199m +3.6m/s 45.5m/s 067.7deg +1.1deg/sec 5 01x01m 00f_ +5.34kHz 1.5/13.5dB/2 7e 141.6km 356.3deg -1.1deg + ?`
+`0.511sec:868.205MHz: 5:1:3D0502 091534: [ +48.78067, +11.01614]deg 2199m +3.6m/s 45.5m/s 067.7deg +1.1deg/sec 5 01x01m 00f_ +5.34kHz 1.5/13.5dB/2 7e 141.6km 356.3deg -1.1deg + ? R B530`
 
 * `0.511s`: pps_offset
 * `868.205MHz`: frequency
@@ -30,3 +30,5 @@ Telnet messages looks as follows:
 * `-1.1deg`: phi
 * `+`: multi_channel (+ == True, this means that more than one channel is used)
 * `?`: confirmed (? == False ... this is always False)
+* `R`: _optional_ unknown (help needed!)
+* `B2100`: _optional_ baro_altitude
