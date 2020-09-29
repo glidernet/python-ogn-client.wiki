@@ -16,7 +16,10 @@ Telnet messages looks as follows:
 * `+1.1deg/sec`: turn_rate
 * `5`: magic_number (help needed!)
 * `01x01m`: gps_status
-* `00f_`: channel and slots (format: ccfo, cc = channel number, f = flarm_timeslot (f == True, _ == False), o = ogn_timeslot (o == True, _ == False))
+* `00f_`: channel and slots (format: `ccfo`)
+  * `cc`: channel number
+  * `f`: flarm_timeslot (f == True, _ == False)
+  * `o`: ogn_timeslot (o == True, _ == False))
 * `+5.34kHz`: frequency_offset
 * `1.5`: decode_quality (SNR from decode ... always lower than the SNR from rf)
 * `13.5dB`: signal_quality
